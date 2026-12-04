@@ -39,7 +39,7 @@ export default function HomePage() {
           <h2 id="about-title">I make things<br />that <em>feel</em> like<br />something.</h2>
           <p className="about-body">An independent creative practice exploring the space between the tangible and the imagined. From a single object to a whole visual world, the work starts with curiosity and follows the material wherever it goes.</p>
           <p className="about-body muted">AFTERFORM is a working placeholder identity. Replace this introduction with the artist’s real story, voice and background.</p>
-          <ArrowLink href="#contact">A little more about me</ArrowLink>
+          <ArrowLink href="/about">A little more about me</ArrowLink>
         </div>
       </section>
 

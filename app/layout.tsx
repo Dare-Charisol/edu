@@ -4,6 +4,7 @@ import { artist } from '@/content/portfolio'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { RevealProvider } from '@/components/reveal-provider'
+import { RouteTransition } from '@/components/route-transition'
 
 export const metadata: Metadata = {
   title: { default: 'AFTERFORM® — Independent 3D Artist', template: '%s — AFTERFORM®' },
@@ -37,7 +38,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
         <SiteHeader />
-        <RevealProvider>{children}</RevealProvider>
+        <RevealProvider>
+          <RouteTransition>{children}</RouteTransition>
+        </RevealProvider>
         <SiteFooter />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       </body>
